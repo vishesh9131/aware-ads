@@ -42,6 +42,14 @@
       "paused": false,
       "id": "aw-banner-3",
       "image": "https://raw.githubusercontent.com/vishesh9131/aware-ads/main/media/ql1.png"
+    },
+    {
+      "type": "ribbon",
+      "weight": 1,
+      "paused": false,
+      "id": "aw-banner-4",
+      "image": "https://raw.githubusercontent.com/vishesh9131/aware-ads/main/media/evv-banner-mx3gte55.png",
+      "name": "Claude-banner"
     }
   ]
 }
