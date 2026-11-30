@@ -1,0 +1,40 @@
+{
+  "ads": [
+    {
+      "id": "my-ad",
+      "type": "ribbon",
+      "image": "https://raw.githubusercontent.com/vishesh9131/aware-ads/main/media/my-ad.png",
+      "cta": {
+        "url": "https://build.nvidia.com"
+      },
+      "weight": 1
+    },
+    {
+      "id": "txt-discord",
+      "type": "text",
+      "text": "Join the Aware People Discord",
+      "cta": {
+        "url": "https://discord.gg/aware"
+      },
+      "weight": 1
+    },
+    {
+      "id": "txt-google",
+      "type": "text",
+      "text": "Google — the ultimate search engine",
+      "cta": {
+        "url": "https://google.com"
+      },
+      "weight": 1
+    },
+    {
+      "id": "txt-zoho",
+      "type": "text",
+      "text": "Zoho — people's favorite, now!",
+      "cta": {
+        "url": "https://zoho.com"
+      },
+      "weight": 1
+    }
+  ]
+}
