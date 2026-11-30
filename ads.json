@@ -43,18 +43,6 @@
       "id": "aw-banner-4",
       "image": "https://raw.githubusercontent.com/vishesh9131/aware-ads/main/media/evv-banner-mx3gte55.png",
       "name": "Claude-banner"
-    },
-    {
-      "type": "ribbon",
-      "weight": 1,
-      "paused": false,
-      "id": "aw-portfolio",
-      "name": "vishesh yadav portfolio",
-      "cta": {
-        "url": "https://vishesh9131.github.io/",
-        "label": "Visit Vishesh"
-      },
-      "image": "https://raw.githubusercontent.com/vishesh9131/aware-ads/main/media/vy-banner-mx3hcuae.png"
     }
   ]
 }
