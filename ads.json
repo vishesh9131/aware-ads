@@ -1,4 +1,5 @@
 {
+  "updatedAt": "2026-11-30T17:30:56.721Z",
   "ads": [
     {
       "id": "my-ad",
@@ -55,14 +56,6 @@
         "url": "https://vishesh9131.github.io/",
         "label": "Visit Vishesh"
       }
-    },
-    {
-      "type": "strip",
-      "round": false,
-      "weight": 1,
-      "paused": false,
-      "id": "aw-portfolio-33",
-      "image": "https://raw.githubusercontent.com/vishesh9131/aware-ads/main/media/342-banner-mx3i7qqi.png"
     },
     {
       "logo": "https://raw.githubusercontent.com/vishesh9131/aware-ads/main/media/aw-ads.png",
