@@ -35,6 +35,16 @@
         "url": "https://zoho.com"
       },
       "weight": 1
+    },
+    {
+      "type": "ribbon",
+      "weight": 1,
+      "paused": false,
+      "id": "aware-banner",
+      "image": "https://raw.githubusercontent.com/vishesh9131/aware-ads/main/media/aware-banner-2340x100.png",
+      "cta": {
+        "url": "https://awww.si/works/"
+      }
     }
   ]
 }
