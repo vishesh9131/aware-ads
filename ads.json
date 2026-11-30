@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:45:52.793Z",
+  "updatedAt": "2026-11-30T17:47:21.492Z",
   "ads": [
     {
       "id": "my-ad",
@@ -44,20 +44,6 @@
       "id": "aw-banner-4",
       "image": "https://raw.githubusercontent.com/vishesh9131/aware-ads/main/media/evv-banner-mx3gte55.png",
       "name": "Claude-banner"
-    },
-    {
-      "logo": "https://raw.githubusercontent.com/vishesh9131/aware-ads/main/media/aw-ads.png",
-      "name": "portfolio",
-      "paused": false,
-      "round": true,
-      "cta": {
-        "url": "https://vishesh9131.github.io/",
-        "label": "visit Vishesh"
-      },
-      "headline": "Vishesh",
-      "weight": 1,
-      "type": "strip",
-      "id": "aw-portfolio-55"
     },
     {
       "id": "bg-3lxx",
