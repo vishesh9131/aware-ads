@@ -40,11 +40,8 @@
       "type": "ribbon",
       "weight": 1,
       "paused": false,
-      "id": "aware-banner",
-      "image": "https://raw.githubusercontent.com/vishesh9131/aware-ads/main/media/aware-banner-2340x100.png",
-      "cta": {
-        "url": "https://awww.si/works/"
-      }
+      "id": "aw-banner-3",
+      "image": "https://raw.githubusercontent.com/vishesh9131/aware-ads/main/media/ql1.png"
     }
   ]
 }
